@@ -15,8 +15,8 @@ I build open-source software, write about what I’m learning, and make interact
 | Project | What to explore |
 | --- | --- |
 | [DevonAkins.com](https://github.com/devonalanakins/devonakins.com) | My portfolio, writing, and browser experiments in mathematics and physics. |
-| [DevonStation](https://github.com/devonalanakins/devon-station) | Personal workspace engineering. The first native SwiftUI workspace is in [draft review](https://github.com/devonalanakins/devon-station/pull/71). |
-| [Knowledge](https://github.com/devonalanakins/knowledge) | Self-hostable wiki and records software with revision history and local tooling. |
+| [DevonStation](https://github.com/devonalanakins/devon-station) | Preserved personal workspace engineering, including a [SwiftUI prototype](https://github.com/devonalanakins/devon-station/pull/71). |
+| [Knowledge](https://github.com/devonalanakins/knowledge) | Self-hostable records software with revision history and local recovery tooling. |
 | [Merit](https://github.com/devonalanakins/merit) | An engineering toolkit for reviewing AI-assisted changes and recording test evidence. |
 | [Rhen](https://github.com/devonalanakins/rhen) · [Invariant](https://github.com/devonalanakins/invariant) | Experimental language design and reproducible lossless-compression research. Both are in draft review. |
 | [Open Lab](https://github.com/devonalanakins/open-lab) | An index for scientific study materials and the draft browser workbench. |
