@@ -1,5 +1,7 @@
 # Devon Alan Akins
 
+CEO of Nona Neuropsychology, community advocate and educator.
+
 **Independent software developer, author, and founder of ANEVUM.**
 
 I build open-source software, write about what I’m learning, and make interactive ways to explore science and mathematics. I’m interested in Apple platforms, scientific computing, and tools people can understand, run, and maintain themselves.
